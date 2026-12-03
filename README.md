@@ -11,7 +11,8 @@ The first line installs the programs and the libraries they need (numpy, scikit-
 The second copies every program into the current folder.
 
 ```
-labaiml knn 8        # copy only some (by name, part of a name, or number)
+labaiml knn          # copy only knn.py
+labaiml knn kmeans   # copy several (part of a name works too, e.g. logistic)
 labaiml --list       # list the programs
 ```
 

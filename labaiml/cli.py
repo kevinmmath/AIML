@@ -1,7 +1,8 @@
 """Copy the bundled lab programs into the current folder.
 
   labaiml              copy every program here
-  labaiml knn 8        copy only these (by name, part of a name, or number)
+  labaiml knn          copy only knn.py
+  labaiml knn kmeans   copy several (a part of a name works too, e.g. logistic)
   labaiml --list       list the programs
 """
 import argparse
@@ -25,8 +26,7 @@ def find(name):
     for p in files:
         if name in (p.name.lower(), p.stem.lower()):
             return p
-    matches = [p for p in files if p.stem.lower().split("_")[0] == name] or \
-              [p for p in files if name in p.name.lower()]
+    matches = [p for p in files if name in p.name.lower()]
     if len(matches) == 1:
         return matches[0]
     if not matches:
