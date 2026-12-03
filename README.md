@@ -1,29 +1,18 @@
-# AIML
+# labaiml
 
-AIML lab programs, installable with pip.
-
-## Install
+AIML lab programs.
 
 ```
-pip install git+https://github.com/kevinmmath/AIML.git
+pip install labaiml
+labaiml
 ```
 
-## Use
+The first line installs the programs and the libraries they need (numpy, scikit-learn, matplotlib).
+The second copies every program into the current folder.
 
 ```
-aiml list            # list the programs
-aiml get             # copy all programs into the current folder
-aiml get knn 8       # copy only some (by name, part of a name, or number)
-aiml get -o labs     # copy into the folder "labs"
-aiml show knn        # print a program
-aiml run knn         # run a program
+labaiml knn 8        # copy only some (by name, part of a name, or number)
+labaiml --list       # list the programs
 ```
 
-## Adding programs
-
-Put new files in `aiml/programs/`, bump `version` in `pyproject.toml`, then commit and push.
-Update an install with:
-
-```
-pip install --upgrade git+https://github.com/kevinmmath/AIML.git
-```
+Update to the newest version with `pip install -U labaiml`.

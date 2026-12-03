@@ -3,17 +3,18 @@ requires = ["setuptools>=61"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "aiml"
+name = "labaiml"
 version = "0.1.0"
 description = "AIML lab programs"
+readme = "README.md"
 requires-python = ">=3.8"
 dependencies = ["numpy", "scikit-learn", "matplotlib"]
 
 [project.scripts]
-aiml = "aiml.cli:main"
+labaiml = "labaiml.cli:main"
 
 [tool.setuptools.packages.find]
-include = ["aiml*"]
+include = ["labaiml*"]
 
 [tool.setuptools.package-data]
-"aiml.programs" = ["*"]
+"labaiml.programs" = ["*"]
