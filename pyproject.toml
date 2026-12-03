@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aiml"
+version = "0.1.0"
+description = "AIML lab programs"
+requires-python = ">=3.8"
+dependencies = ["numpy", "scikit-learn", "matplotlib"]
+
+[project.scripts]
+aiml = "aiml.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["aiml*"]
+
+[tool.setuptools.package-data]
+"aiml.programs" = ["*"]
